@@ -1,0 +1,106 @@
+{
+  "build": "pass-429011d93e28",
+  "files": [
+    {
+      "name": "_headers",
+      "sha256": "f954ed7236b770b470978ccb4029909bf214df37c645673b47c945fb885edd75",
+      "bytes": 310,
+      "gzip": 139,
+      "brotli": 106
+    },
+    {
+      "name": "assets/BarlowCondensed-SemiBold-RTXESD35.ttf",
+      "sha256": "31f11ff391c790a36b977fc01e0880656762ac26f6634a0e6ff4f80c7d4c534f",
+      "bytes": 166692,
+      "gzip": 73480,
+      "brotli": 66653
+    },
+    {
+      "name": "assets/SourceSerif4-Bold-JUI5BT4L.ttf",
+      "sha256": "7cf4f4e1ad74f45058d5bc61716b82560442fbdcd9d3654d2dea96bf6c683d86",
+      "bytes": 271568,
+      "gzip": 118704,
+      "brotli": 102974
+    },
+    {
+      "name": "assets/SourceSerif4-Regular-FMG7XTU4.ttf",
+      "sha256": "e5a4ee6a3d87bb9024796be390c6771e2a0eb1883dae25effaf57ca01668e24b",
+      "bytes": 261868,
+      "gzip": 111005,
+      "brotli": 96023
+    },
+    {
+      "name": "assets/district-VKTVQ7CR.webp",
+      "sha256": "808c6a61e3ad43e4312619ca40e8532c3b25cce7c028086e9dc679756845af17",
+      "bytes": 60582,
+      "gzip": 60490,
+      "brotli": 60586
+    },
+    {
+      "name": "assets/hero-AVVKVZ5Y.glb",
+      "sha256": "0c508f4a5dbe809677121b23bbd9ccb38b0fbf040281f16aa6fd516a4b3eb70a",
+      "bytes": 2203516,
+      "gzip": 501631,
+      "brotli": 395644
+    },
+    {
+      "name": "assets/loop-593160380134a9d4.mp4",
+      "sha256": "593160380134a9d4c118023a1d7f428de7b62e224de8deefad8aa840dfa92167",
+      "bytes": 1769840,
+      "gzip": 1769006,
+      "brotli": 1769848
+    },
+    {
+      "name": "assets/portrait-c2074fee65649ace.webp",
+      "sha256": "c2074fee65649aceddc9c264db0724bd91344b50f32bbeecac2f36a9d9eb8bed",
+      "bytes": 43656,
+      "gzip": 43541,
+      "brotli": 43660
+    },
+    {
+      "name": "assets/poster-dd127c6d2bd0dcf4.webp",
+      "sha256": "dd127c6d2bd0dcf445cb646519a34efaff691fbfb927e32d038aa3404168d745",
+      "bytes": 100002,
+      "gzip": 99910,
+      "brotli": 100007
+    },
+    {
+      "name": "credits.html",
+      "sha256": "65cfbb30c572922972d7da998dbc098546584f3b53e94457d757b6b1e909073f",
+      "bytes": 12476,
+      "gzip": 3832,
+      "brotli": 3418
+    },
+    {
+      "name": "credits.txt",
+      "sha256": "ffb08a5a925d85f4f5039241e02a160c8d9dec605c81178ef5c9a312fce53211",
+      "bytes": 11276,
+      "gzip": 3090,
+      "brotli": 2798
+    },
+    {
+      "name": "game-2ad85d10973a3be2.js",
+      "sha256": "2ad85d10973a3be239cb4443a7375f5d6f2e70c3a2b305f0e5fff2ecc8599991",
+      "bytes": 734949,
+      "gzip": 208609,
+      "brotli": 192187
+    },
+    {
+      "name": "game-75fdd5c527efdcdd.css",
+      "sha256": "75fdd5c527efdcdd13f641f94edc61d01b2d381c3be3d928d22a9e5b770ac02a",
+      "bytes": 10992,
+      "gzip": 3218,
+      "brotli": 3012
+    },
+    {
+      "name": "index.html",
+      "sha256": "76099dad481ddd9b880450984b7ae03328d56d150957e3adc9ceb7571e639d1f",
+      "bytes": 21931,
+      "gzip": 9993,
+      "brotli": 9493
+    }
+  ],
+  "poster": "./assets/poster-dd127c6d2bd0dcf4.webp",
+  "portrait": "./assets/portrait-c2074fee65649ace.webp",
+  "film": "./assets/loop-593160380134a9d4.mp4"
+}
